@@ -215,8 +215,8 @@
         es: ['Campaña MOVA Made to Move | Santiago Madriz', 'Mirá MOVA Made to Move, una campaña audiovisual de ropa deportiva producida en Costa Rica por Santiago Madriz.']
       },
       pairs: [
-        ['MOVA · Campaña deportiva', 'MOVA · Sportswear campaign'], ['Una pieza de campaña guiada por el movimiento, creada para MOVA en una pista al aire libre en Costa Rica.', 'A movement-led campaign film created for MOVA on an outdoor track in Costa Rica.'],
-        ['El movimiento como lenguaje visual.', 'Motion as the visual language.'], ['Ropa deportiva, paisaje y movimiento atlético reunidos en una pieza concisa para redes.', 'Sportswear, landscape, and athletic movement brought together in a concise campaign film for social delivery.'],
+        ['MOVA · Campaña deportiva', 'MOVA · Sportswear campaign'], ['Una pieza de campaña guiada por el movimiento, creada para MOVA dentro de un gimnasio de entrenamiento, alrededor de la fuerza, el control y la luz.', 'A movement-led campaign film created for MOVA inside a training gym, built around strength, control, and light.'],
+        ['El movimiento como lenguaje visual.', 'Motion as the visual language.'], ['Ropa deportiva, entrenamiento de fuerza e iluminación en penumbra reunidos en una pieza concisa para redes.', 'Sportswear, strength training, and low-key light brought together in a concise campaign film for social delivery.'],
         ['Ver en Instagram ↗', 'View on Instagram ↗'], ['Producción audiovisual para marcas', 'Brand video production'], ['Cliente', 'Client'], ['Reel de campaña', 'Campaign reel']
       ]
     },
